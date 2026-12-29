@@ -1,35 +1,14 @@
-# Software con IA para gestionar incidencias de obra y postventa inmobiliaria
+<p><a href="https://repaso-ai.pages.dev/"><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="Repasos de obra, de la foto al arreglo. Un móvil fotografía un azulejo roto en una pared y la incidencia queda registrada."></picture></a></p>
 
-## REPASO AI: de la foto al cierre técnico verificado
+# Software con IA para gestionar incidencias de obra y postventa
 
-[![Demo pública](https://img.shields.io/badge/demo-repaso--ai.pages.dev-4bd4c2?style=for-the-badge&labelColor=061f24)](https://repaso-ai.pages.dev/)
-[![CI](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/actions/workflows/codeql.yml/badge.svg)](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/actions/workflows/codeql.yml)
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-ffffff?style=flat-square&logo=nextdotjs&logoColor=000000)](https://nextjs.org/)
-[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020?style=flat-square&logo=cloudflare&logoColor=white)](https://pages.cloudflare.com/)
-[![Node 22](https://img.shields.io/badge/Node.js-22-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+Una maqueta que se puede recorrer: haces una foto del defecto, la IA propone la ficha, una persona la revisa y el aviso llega al gremio. La incidencia solo se cierra con la foto de después. Para promotoras, constructoras y equipos de postventa.
 
-![Software de gestión de incidencias de obra y postventa inmobiliaria con IA](public/media/hero-quality-review.webp)
+**[Abrir la demo](https://repaso-ai.pages.dev/)** · [Ver una incidencia paso a paso](https://repaso-ai.pages.dev/demo/) · [Preguntas](#preguntas-frecuentes-sobre-la-gestión-de-incidencias-con-ia)
 
-**REPASO AI es una demo funcional de software para gestionar incidencias de obra, preentrega y postventa inmobiliaria con inteligencia artificial.** Convierte una fotografía, un mensaje o un documento incompleto en una incidencia revisable; conserva la decisión técnica humana; exige evidencia antes del cierre; y devuelve lo aprendido al proceso como recurrencia, checklist o acción preventiva.
+Los datos son inventados. REPASO AI enseña el proceso, pero no recibe fotos ni llama a una IA.
 
-Está pensada para promotoras, constructoras, direcciones facultativas y equipos de calidad o postventa que necesitan reducir información incompleta, reasignaciones, cierres débiles y defectos repetitivos. No es una promesa de automatización total: es una experiencia interactiva, auditable y desplegada que demuestra el circuito completo con datos sintéticos y límites visibles.
-
-Este repositorio funciona como producto demostrativo y como **caso de estudio de IA aplicada al control de calidad en construcción**. Documenta el problema, el diseño del workflow, la diferencia frente a un gestor de tickets, la arquitectura, la seguridad, el ROI, el piloto y todas las decisiones tomadas durante el desarrollo.
-
-> **Estado de candidatura.** REPASO AI fue presentado como candidatura independiente al **Metrovacesa AI Challenge II**. Ante un problema técnico con la carga del formulario, se preparó y remitió un paquete de candidatura con demo pública, dossier completo y resumen ejecutivo. La existencia de la candidatura no implica selección, validación ni relación comercial con Metrovacesa.
-
-## Guía completa: gestión de incidencias de construcción con IA
-
-En este artículo se puede comprobar:
-
-- cómo estructurar una incidencia de obra a partir de evidencia incompleta;
-- cómo aplicar IA en postventa inmobiliaria sin delegar decisiones técnicas;
-- qué diferencia este enfoque de un software de ticketing convencional;
-- cómo verificar una reparación antes de cerrar el caso;
-- cómo detectar recurrencias sin fusionar incidencias automáticamente;
-- qué controles de seguridad necesita una futura plataforma con uploads e IA;
-- cómo calcular el ROI mediante supuestos editables y no mediante resultados inventados.
+<p><picture><source media="(max-width: 767px)" srcset=".github/steps-phone.webp"><img src=".github/steps.webp" width="100%" alt="Tres pasos: Haces una foto del defecto. La IA propone la ficha y una persona la corrige. Solo se cierra con la foto de después."></picture></p>
 
 ## Demo del software de gestión de incidencias
 
@@ -40,9 +19,7 @@ En este artículo se puede comprobar:
 - [Explorar inteligencia preventiva](https://repaso-ai.pages.dev/inteligencia/)
 - [Editar el ROI y revisar el piloto](https://repaso-ai.pages.dev/impacto/)
 - [Revisar metodología, seguridad y límites](https://repaso-ai.pages.dev/metodologia/)
-- [Leer el case study completo](docs/case-study.md)
-- [Abrir el dossier de candidatura](output/pdf/repaso-ai-candidatura.pdf)
-- [Abrir el resumen ejecutivo](output/pdf/repaso-ai-resumen-ejecutivo.pdf)
+- [Leer el caso completo](docs/case-study.md)
 
 ## El problema de gestionar incidencias de obra y postventa
 
@@ -55,7 +32,7 @@ En obra y postventa, la incidencia rara vez nace completa. La evidencia queda fr
 - una foto “después” puede parecer suficiente sin demostrar la reparación;
 - el caso se cierra, pero la organización vuelve a encontrar el mismo patrón.
 
-Un gestor de tickets mueve solicitudes entre estados. La gestión de incidencias de construcción exige algo más: **evidencia suficiente, criterio profesional, trazabilidad y aprendizaje preventivo**.
+Un gestor de tickets mueve solicitudes entre estados. La gestión de incidencias de construcción exige algo más: **pruebas, una persona que decide, un historial y menos errores la próxima vez**.
 
 ## Cómo funciona el software de gestión de incidencias
 
@@ -226,9 +203,9 @@ El proyecto siguió un proceso de producto completo:
 7. corrección de falsa precisión, claims ambiguos y estados automáticos;
 8. generación de imágenes documentales sintéticas;
 9. pruebas unitarias, E2E, accesibilidad y headers de producción;
-10. despliegue en Cloudflare Pages y preparación del dossier de candidatura.
+10. despliegue en Cloudflare Pages.
 
-El trabajo fue dirigido por **Christian Calabrò** con un workflow intensivo de ingeniería asistida por IA. La etiqueta de trabajo empleada por el autor para documentar esa sesión fue **“5.6 Sol Extra High”**. Se publica como nombre interno del modo de razonamiento y revisión, no como una denominación comercial o certificación pública de un proveedor de modelos. La estrategia, las decisiones de producto, la selección de riesgos y la aprobación final permanecieron bajo dirección humana.
+El trabajo fue dirigido por **Christian Calabrò** con un workflow intensivo de ingeniería asistida por IA. La estrategia, las decisiones de producto, la selección de riesgos y la aprobación final permanecieron bajo dirección humana.
 
 El [case study](docs/case-study.md) documenta decisiones, objeciones, iteraciones y evidencias.
 
@@ -310,7 +287,6 @@ scripts/                generación del dossier y capturas reproducibles
 - [Guion de demo](docs/demo-script.md)
 - [Sistema de diseño](DESIGN.md)
 - [Definición de producto](PRODUCT.md)
-- [Dossier de candidatura](output/pdf/repaso-ai-candidatura.pdf)
 - [Checksums de artefactos](ARTIFACTS.sha256)
 
 ## Preguntas frecuentes sobre la gestión de incidencias con IA
@@ -335,15 +311,15 @@ La versión pública es una demo estática con datos e imágenes sintéticos. Un
 
 Sí. La [demo guiada](https://repaso-ai.pages.dev/demo/) permite recorrer captura, análisis, posible duplicado, asignación, verificación y cierre trazable sin enviar información a un servidor.
 
-## Autor: diseño y desarrollo de productos con IA
+## Quién lo hace
 
-REPASO AI fue concebido y dirigido por [Christian Calabrò](https://github.com/Hiberius).
+[Generation L](https://generationl.agency/?utm_source=github&utm_campaign=software-gestion-incidencias-obra-postventa-ia) es la agencia de Christian Calabrò en València: diseño y marketing desde 2009, y el software que usamos lo escribimos nosotros. Hacemos software a medida para empresas, del primer boceto a la última pantalla.
 
-Este repositorio también funciona como muestra del tipo de productos que construye: conceptos AI-first convertidos en experiencias utilizables, con estrategia, diseño, arquitectura, seguridad, evaluación y narrativa comercial resueltos como un único sistema.
-
-Para una colaboración, piloto o adaptación del producto, utiliza [GitHub Discussions](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/discussions) o abre una [consulta](https://github.com/Hiberius/software-gestion-incidencias-obra-postventa-ia/issues/new/choose) sin incluir datos confidenciales.
+**[Pide una propuesta](https://generationl.agency/get-a-proposal?utm_source=github&utm_campaign=software-gestion-incidencias-obra-postventa-ia)** o escribe a [christian@generationl.agency](mailto:christian@generationl.agency). Contesta Christian.
 
 ## Avisos
+
+Ha participado como candidatura independiente en el **Metrovacesa AI Challenge II**, sin relación comercial con Metrovacesa.
 
 - Todos los nombres, promociones, viviendas, proveedores, incidencias, imágenes y métricas operativas son sintéticos.
 - El producto no emite diagnósticos técnicos certificados.
